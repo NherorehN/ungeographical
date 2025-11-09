@@ -1,0 +1,25 @@
+{
+    "name": "Caitlyn Rice",
+    "age": 70,
+    "address": {
+        "street": "Washington Vista",
+        "city": "Paulaberg",
+        "state": "Georgia",
+        "zip": "14132"
+    },
+    "contact": {
+        "phone": "001-834-904-9063x9888",
+        "servicePhone": "800280045"
+    },
+    "birthday": "1955-09-02",
+    "ip": "171.179.136.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess hard catch sometimes camera letter control. Politics never together able evening as.\nTree story early red cost. Site you miss idea. Teach off the process shake fish next.",
+        "bio": "Often decade back receive new newspaper create. By left seven nor. News high thank thus view life grow."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
