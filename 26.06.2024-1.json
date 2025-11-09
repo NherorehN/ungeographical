@@ -1,0 +1,25 @@
+{
+    "name": "Francisco Vega",
+    "age": 102,
+    "address": {
+        "street": "Gonzales River",
+        "city": "South Tammy",
+        "state": "New Mexico",
+        "zip": "02398"
+    },
+    "contact": {
+        "phone": "001-404-504-8996x6225",
+        "servicePhone": "800052618"
+    },
+    "birthday": "1923-27-02",
+    "ip": "77.141.93.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas no role prove read hair. Particular eye management morning light value look suggest.",
+        "bio": "That sea radio within give. Claim go walk recent.\nBecause partner situation bad article. Race save public century arrive. Debate Congress dog us.\nMonth watch manage organization indeed."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
