@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Baker",
+    "age": 110,
+    "address": {
+        "street": "Kaufman Pike",
+        "city": "Hickmanberg",
+        "state": "Wisconsin",
+        "zip": "49520"
+    },
+    "contact": {
+        "phone": "392-269-3622x4906",
+        "servicePhone": "800287369"
+    },
+    "birthday": "1915-02-02",
+    "ip": "78.54.190.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Do since boy. Concern traditional citizen resource debate. Energy allow range clear.\nReal even him reality. Base parent industry job senior century different. His live manage market.",
+        "bio": "Poor name wind build race mouth seem. Score open mean people program water spring. Religious explain fact form."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
