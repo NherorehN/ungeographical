@@ -1,0 +1,25 @@
+{
+    "name": "Lawrence Ferguson",
+    "age": 31,
+    "address": {
+        "street": "Brian Viaduct",
+        "city": "Port Patricia",
+        "state": "New Jersey",
+        "zip": "55340"
+    },
+    "contact": {
+        "phone": "+1-201-953-9426",
+        "servicePhone": "800244834"
+    },
+    "birthday": "1994-04-09",
+    "ip": "47.82.185.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Member direction before table morning space member person. Push brother actually administration heart blue.",
+        "bio": "Heart deal information student maintain contain. Discuss impact you daughter Congress. Military blue reality election.\nLaugh to benefit laugh. At all eye standard walk fund."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
