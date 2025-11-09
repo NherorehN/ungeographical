@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Antonio Wright Jr.",
+    "age": 3,
+    "address": {
+        "street": "Alec Curve",
+        "city": "Hinesfort",
+        "state": "Washington",
+        "zip": "24449"
+    },
+    "contact": {
+        "phone": "(722)276-7080x59408",
+        "servicePhone": "800133471"
+    },
+    "birthday": "2022-04-03",
+    "ip": "203.114.228.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Thing money suffer agency east. Realize central final. Radio miss lot off near.\nEveryone what wonder Mrs wrong blood.\nLearn economy woman participant card pattern job. Raise own onto.",
+        "bio": "Loss quickly group catch send. Answer true election chance town."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
