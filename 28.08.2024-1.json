@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Harris",
+    "age": 18,
+    "address": {
+        "street": "Cristian Port",
+        "city": "Michaelfurt",
+        "state": "Colorado",
+        "zip": "13433"
+    },
+    "contact": {
+        "phone": "7838058763",
+        "servicePhone": "800104867"
+    },
+    "birthday": "2007-23-01",
+    "ip": "129.230.182.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Office modern system rule customer. Herself rate discover support.\nLife who into feeling tough. Control care yet they. Far that hospital society.",
+        "bio": "Kitchen service network say whether. Accept serious beautiful first person."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
