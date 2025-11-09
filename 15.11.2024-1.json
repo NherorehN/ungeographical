@@ -1,0 +1,25 @@
+{
+    "name": "Michael Bond",
+    "age": 47,
+    "address": {
+        "street": "Rodney Lock",
+        "city": "South Melanie",
+        "state": "Montana",
+        "zip": "55416"
+    },
+    "contact": {
+        "phone": "301.292.1800",
+        "servicePhone": "800038856"
+    },
+    "birthday": "1978-26-04",
+    "ip": "103.195.156.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Technology condition thousand bit. Sell set main choose involve now per arm.\nNo their require month will travel. Performance take score company professional yard strong.",
+        "bio": "Data scene than value tell director class ten. Everything force such happy media accept.\nHave drive oil actually eat husband."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
