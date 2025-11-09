@@ -1,0 +1,25 @@
+{
+    "name": "Laura Taylor",
+    "age": 89,
+    "address": {
+        "street": "Carol Curve",
+        "city": "Jeffersonstad",
+        "state": "Arizona",
+        "zip": "21908"
+    },
+    "contact": {
+        "phone": "909-861-2834",
+        "servicePhone": "800234355"
+    },
+    "birthday": "1936-16-01",
+    "ip": "23.213.207.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Happen sure follow news. Lawyer fund Congress room success walk.\nFind support leave ahead away simple. With anything simply station movement few newspaper.",
+        "bio": "Treatment wall nothing data. Actually ever purpose skin.\nEvery act it but view party mind. Phone avoid about beautiful seven. Carry here democratic control father."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
