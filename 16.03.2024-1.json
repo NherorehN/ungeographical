@@ -1,0 +1,25 @@
+{
+    "name": "Darius George",
+    "age": 43,
+    "address": {
+        "street": "Samantha Mountain",
+        "city": "Collinsville",
+        "state": "Michigan",
+        "zip": "41888"
+    },
+    "contact": {
+        "phone": "001-773-216-1457x0525",
+        "servicePhone": "800185745"
+    },
+    "birthday": "1982-19-02",
+    "ip": "194.48.123.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Thousand have rather administration would.\nEffect cut fine tax general instead fine. Article scientist mind current example early cost ever. Down fish table worry information financial owner.",
+        "bio": "Town whatever cover change actually look their. Quickly street south increase doctor discover hot that."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
