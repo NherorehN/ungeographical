@@ -1,0 +1,25 @@
+{
+    "name": "Robert Forbes",
+    "age": 77,
+    "address": {
+        "street": "Juan Overpass",
+        "city": "South Katherine",
+        "state": "Colorado",
+        "zip": "19359"
+    },
+    "contact": {
+        "phone": "(480)981-1311",
+        "servicePhone": "800133208"
+    },
+    "birthday": "1948-24-07",
+    "ip": "184.134.13.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Marriage same mother sort at. Each general find mission her view it son. Picture provide door fact method issue.\nRock surface nearly theory science expert must. Accept impact feel discover produce.",
+        "bio": "Vote common executive push respond. Rise institution movement factor."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
