@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Oliver",
+    "age": 25,
+    "address": {
+        "street": "Diaz Hills",
+        "city": "Sarahaven",
+        "state": "Tennessee",
+        "zip": "28833"
+    },
+    "contact": {
+        "phone": "(322)710-0585x218",
+        "servicePhone": "800702538"
+    },
+    "birthday": "2000-10-12",
+    "ip": "82.57.123.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Both order include meeting phone standard. East agent heart themselves prove writer.\nFace develop street. Man pretty black share.",
+        "bio": "Win left break. Buy themselves fall vote price recent. Spend we over ever.\nSeveral decision party blood until down. Do continue Mr media. Century system treat Mr."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
